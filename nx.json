@@ -27,10 +27,7 @@
         "{workspaceRoot}/eslint.config.mjs"
       ]
     },
-    "@nx/vite:test": {
-      "cache": true,
-      "inputs": ["default", "^production"]
-    }
+    "@nx/vite:test": { "cache": true, "inputs": ["default", "^production"] }
   },
   "generators": {
     "@nx/angular:application": {
@@ -39,5 +36,7 @@
       "style": "css",
       "unitTestRunner": "vitest"
     }
-  }
+  },
+  "nxCloudId": "68ace88bfaf58af70234efa2",
+  "nxCloudUrl": "https://staging.nx.app"
 }
